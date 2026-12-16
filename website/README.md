@@ -14,7 +14,7 @@ Then visit `http://localhost:8080`.
 
 ## Deploy independently to Vercel
 
-Import this website repository and leave Vercel's Root Directory at the repository root (`.`). Choose **Other** as the framework preset; no build command or output directory is required. Vercel serves `index.html` as a static site.
+Import the `Track.player.app` GitHub repository and set Vercel's **Root Directory** to `website` (not `.`). Choose **Other** as the framework preset; leave the build command and output directory empty. Vercel will serve `website/index.html` as a static site.
 
 The contact action currently opens an email addressed to `hello@track.player.app`. Configure that mailbox or change the address in `index.html` before publishing. There is no waitlist form or waitlist backend.
 
