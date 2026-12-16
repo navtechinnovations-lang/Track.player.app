@@ -16,7 +16,7 @@ Then visit `http://localhost:8080`.
 
 Import the `Track.player.app` GitHub repository and leave Vercel's **Root Directory** at the repository root (`.`). The root `vercel.json` selects the `website` folder as the static output; no build or install step is needed. If you have overridden the framework or output directory in Vercel project settings, reset those settings so the repository configuration applies.
 
-The contact action currently opens an email addressed to `hello@track.player.app`. Configure that mailbox or change the address in `index.html` before publishing. There is no waitlist form or waitlist backend.
+The contact action opens the visitor's default email app, addressed to `navtechinnovations@gmail.com` with a prefilled subject. There is no contact form submission service, waitlist form, or waitlist backend.
 
 ## Editing
 

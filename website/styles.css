@@ -109,6 +109,8 @@ h2 { margin-bottom: 15px; font-size: clamp(34px, 4vw, 48px); line-height: 1.12; 
 .contact-section { display: flex; align-items: center; justify-content: space-between; gap: 32px; padding-block: 105px; }
 .contact-section h2 { margin-bottom: 12px; }
 .contact-section > div > p:last-child { max-width: 540px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+.contact-email { color: #315f3c; font-weight: 700; text-underline-offset: 3px; }
+.contact-email:hover { color: #173d29; }
 .button-light { flex: 0 0 auto; color: #183c28; background: var(--bright); }
 .button-light:hover { background: #a7e362; }
 .site-footer { min-height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line); color: #77847a; font-size: 10px; }
